@@ -1,24 +1,46 @@
-# 💫 About Me:
-Currently working on front-end projects using React.js framework.<br>I'm also learning and improving my back-end skils.<br>Currently Junior SWE in Maasai Mara University.<br> 
+<div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Fawzy&fontSize=56&fontColor=ffffff&fontAlignY=35" width="100%" alt="Fawzy" />
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/_.f.a.u.7.a.n.__) 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=500&lines=Software+Engineering+Student;Frontend+%2B+Backend+Developer;Always+building+something" alt="Typing intro" />
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=faw7an&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=faw7an&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=faw7an&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/_.f.a.u.7.a.n.__)
+![Profile views](https://komarev.com/ghpvc/?username=faw7an&style=for-the-badge&color=2c5364&label=PROFILE+VIEWS)
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+</div>
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=faw7an&limit=5&theme=dark&combine_all_yearly_contributions=true)
+## 👋 About Me
 
----
-[![](https://visitcount.itsvg.in/api?id=faw7an&icon=2&color=0)](https://visitcount.itsvg.in)
+- 🎓 Third-year **BSc Computer Science** (Software Engineering) at Maasai Mara University
+- 📍 Based in Mombasa, Kenya
+- 🔭 Building web apps with **React** and **Next.js**
+- 🌱 Levelling up my **backend** skills
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🛠️ Tech Stack
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,html,css" alt="C, C++, Java, Python, JavaScript, HTML, CSS" />
+
+**Frameworks**
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,spring,django,flutter" alt="React, Next.js, Node.js, Express, Spring, Django, Flutter" />
+
+**Data & Tools**
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,prisma,docker,npm,github,postman,figma" alt="PostgreSQL, MySQL, Prisma, Docker, npm, GitHub, Postman, Figma" />
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=faw7an&theme=github_dark" width="100%" alt="Profile details" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=faw7an&theme=github_dark" width="49%" alt="Stats" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=faw7an&theme=github_dark" width="49%" alt="Top languages" />
+
+<img src="https://streak-stats.demolab.com?user=faw7an&theme=github-dark-blue&hide_border=true" alt="Contribution streak" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=100&section=footer" width="100%" alt="" />
+
+</div>
