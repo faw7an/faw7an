@@ -40,6 +40,7 @@
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=faw7an&theme=github_dark" width="49%" alt="Top languages" />
 
 <img src="https://streak-stats.demolab.com?user=faw7an&theme=github-dark-blue&hide_border=true" alt="Contribution streak" />
+<!-- <img src="https://streak-stats.demolab.com?user=faw7an&theme=github-dark-blue&hide_border=true&background=0d1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&card_width=400" width="50%" alt="Contribution streak" /> -->
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=100&section=footer" width="100%" alt="" />
 
